@@ -7,15 +7,15 @@
   ],
   "packages": {
     ".": {
-      "release-type": "node",
+      "release-type": "rust",
       "include-component-in-tag": false,
       "tag-prefix": "v",
       "changelog-path": "CHANGELOG.md",
       "extra-files": [
         {
-          "type": "toml",
-          "path": "Cargo.toml",
-          "jsonpath": "$.workspace.package.version"
+          "type": "json",
+          "path": "package.json",
+          "jsonpath": "$.version"
         }
       ]
     }
