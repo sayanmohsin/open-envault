@@ -11,6 +11,16 @@
 * harden atomic writes and document CI/GitHub responsibilities without a
   Doppler dependency
 
+## [0.4.1](https://github.com/sayanmohsin/open-envault/compare/v0.4.0...v0.4.1) (2026-12-05)
+
+
+### Bug Fixes
+
+* **ci:** sync Cargo lockfile in release PRs ([6f67265](https://github.com/sayanmohsin/open-envault/commit/6f672655093640090c40d99e146273e300c8dc2d))
+* **ci:** update Cargo.lock for releases ([734efad](https://github.com/sayanmohsin/open-envault/commit/734efad7c13448f54601e2a79fcbdcfbbcc25f1e))
+* **ci:** use Rust release strategy for Cargo lockfile ([3feb6e1](https://github.com/sayanmohsin/open-envault/commit/3feb6e13354ca10c1065c039c21cc3e7d0123ceb))
+* **deps:** remediate RustSec crypto advisories ([f2236db](https://github.com/sayanmohsin/open-envault/commit/f2236db96908e98fb136f973123a12fc1b2e8841))
+
 ## [0.4.0](https://github.com/sayanmohsin/open-envault/compare/v0.3.2...v0.4.0) (2026-09-13)
 
 
