@@ -52,4 +52,4 @@ jobs:
       - uses: oven-sh/setup-bun@v2
         with:
           bun-version: latest
-      - run: npx --yes --package @sayanmohsin/nice-code@0.4.0 nice-code --all --project . --format text
+      - run: npx --yes --package @sayanmohsin/nice-code@0.4.1 nice-code --all --project . --format text
