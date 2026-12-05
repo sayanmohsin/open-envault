@@ -19,8 +19,8 @@ jobs:
         with:
           components: rustfmt, clippy
       - run: cargo fmt --all -- --check
-      - run: cargo test --workspace
-      - run: cargo clippy --workspace --all-targets -- -D warnings
+      - run: cargo test --locked --workspace
+      - run: cargo clippy --locked --workspace --all-targets -- -D warnings
 
   full:
     name: Full main validation
@@ -32,17 +32,17 @@ jobs:
         with:
           components: rustfmt, clippy
       - run: cargo fmt --all -- --check
-      - run: cargo check --workspace
-      - run: cargo test --workspace
-      - run: cargo clippy --workspace --all-targets -- -D warnings
-      - run: cargo doc --workspace --no-deps
-      - run: cargo build --release --workspace
+      - run: cargo check --locked --workspace
+      - run: cargo test --locked --workspace
+      - run: cargo clippy --locked --workspace --all-targets -- -D warnings
+      - run: cargo doc --locked --workspace --no-deps
+      - run: cargo build --locked --release --workspace
       - name: Cross-tool interop with official sops
         run: |
           mkdir -p "$RUNNER_TEMP/sops"
-          curl -sL -o "$RUNNER_TEMP/sops/sops" https://github.com/getsops/sops/releases/download/v3.13.3/sops-v3.13.3.linux.amd64
+          curl --fail --show-error --location --retry 3 --output "$RUNNER_TEMP/sops/sops" https://github.com/getsops/sops/releases/download/v3.13.3/sops-v3.13.3.linux.amd64
           chmod +x "$RUNNER_TEMP/sops/sops"
-          SOPS_BIN="$RUNNER_TEMP/sops/sops" cargo test -p open-envault --test interop
+          SOPS_BIN="$RUNNER_TEMP/sops/sops" cargo test --locked -p open-envault --test interop
 
   nice-code:
     name: Nice Code
@@ -52,4 +52,4 @@ jobs:
       - uses: oven-sh/setup-bun@v2
         with:
           bun-version: latest
-      - run: npx -y @sayanmohsin/nice-code@0.1.12 --all --project . --format text
+      - run: npx --yes --package @sayanmohsin/nice-code@0.4.0 nice-code --all --project . --format text

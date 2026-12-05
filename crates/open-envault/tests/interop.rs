@@ -7,6 +7,8 @@
 //! an additional cross-tool test verifies that our encrypted output decrypts
 //! with official SOPS.
 
+#![allow(deprecated)] // SOPS golden fixtures use classic age X25519 identities.
+
 use open_envault::crypto::keys::{self, Identity};
 use std::{fs, path::PathBuf, process::Command};
 

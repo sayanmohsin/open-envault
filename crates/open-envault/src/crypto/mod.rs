@@ -1,3 +1,8 @@
+// SOPS dotenv files use classic age X25519 recipients. Keep this compatibility
+// surface until SOPS supports post-quantum recipients; new formats must use
+// age's post-quantum API instead.
+#![allow(deprecated)]
+
 //! Native SOPS-over-age encryption for open_envault.
 //!
 //! This crate implements the SOPS file format for dotenv documents with age
