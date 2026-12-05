@@ -1,22 +1,17 @@
 {
-  "plugins": [
-    {
-      "type": "cargo-workspace",
-      "merge": false
-    }
-  ],
   "packages": {
     ".": {
-      "release-type": "rust",
+      "release-type": "node",
       "include-component-in-tag": false,
       "tag-prefix": "v",
       "changelog-path": "CHANGELOG.md",
       "extra-files": [
         {
-          "type": "json",
-          "path": "package.json",
-          "jsonpath": "$.version"
-        }
+          "type": "toml",
+          "path": "Cargo.toml",
+          "jsonpath": "$.workspace.package.version"
+        },
+        "Cargo.lock"
       ]
     }
   }
