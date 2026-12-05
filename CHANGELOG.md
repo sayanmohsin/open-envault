@@ -11,6 +11,13 @@
 * harden atomic writes and document CI/GitHub responsibilities without a
   Doppler dependency
 
+## [0.4.2](https://github.com/sayanmohsin/open-envault/compare/v0.4.1...v0.4.2) (2026-12-05)
+
+
+### Bug Fixes
+
+* **release:** use supported macOS runners ([caac5e7](https://github.com/sayanmohsin/open-envault/commit/caac5e7544c51f08b625daf29991013ee5ecce5c))
+
 ## [0.4.1](https://github.com/sayanmohsin/open-envault/compare/v0.4.0...v0.4.1) (2026-12-05)
 
 
