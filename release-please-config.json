@@ -1,4 +1,10 @@
 {
+  "plugins": [
+    {
+      "type": "cargo-workspace",
+      "merge": false
+    }
+  ],
   "packages": {
     ".": {
       "release-type": "node",
