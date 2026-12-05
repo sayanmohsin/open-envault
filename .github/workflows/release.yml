@@ -126,7 +126,7 @@ jobs:
           else
             (cd release && shasum -a 256 "$asset" > "checksum-${{ matrix.target }}.txt")
           fi
-      - uses: actions/upload-artifact@v6
+      - uses: actions/upload-artifact@v7
         with:
           name: binary-${{ matrix.target }}
           path: release/*
