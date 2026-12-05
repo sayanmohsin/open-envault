@@ -1,0 +1,4 @@
+[[IgnoredVulns]]
+id = "RUSTSEC-2026-0374"
+effectiveUntil = 2027-03-05
+reason = "This advisory reports that basic-toml is unmaintained, not a known exploitable vulnerability. It is pulled by age 0.13's i18n build dependencies and has no fixed release. Recheck upstream before this exception expires."
